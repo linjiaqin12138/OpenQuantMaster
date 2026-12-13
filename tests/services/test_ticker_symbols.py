@@ -1,6 +1,6 @@
 import pytest
 
-from src.utils.symbols import a_share_symbol_candidates
+from src.use_cases.ticker import a_share_symbol_candidates
 
 
 @pytest.mark.unit
